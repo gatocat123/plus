@@ -1,21 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Niños",Discovery Kids
+#EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-logo="https://i.imgur.com/DUrubYX.png" group-title="Niños",Discovery Kids
 https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Peliculas",Warner Channel
+#EXTINF:-1 tvg-id="WarnerChannel.us" tvg-logo="https://i.imgur.com/eWt7tU5.png" group-title="Peliculas",Warner Channel
 https://cdnbarinas.tvzamora.com/warner/index.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Peliculas",USA Network (1080p)
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://i.imgur.com/LbGvnjC.png" group-title="Peliculas",USA Network (1080p)
 https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 tvg-id="Film&Arts.us" tvg-logo="https://i.imgur.com/Nog80oD.png" group-title="Peliculas",Film & Arts 
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us" tvg-logo="https://i.imgur.com/50H88lD.jpeg" group-title="Deportes",Telemundo Deportes
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.caid=telemundodeportesahora_linear&ads.csid=xumo_%5BPLATFORM%5D_telemundodeportesahora_ssai_cro&ads._fw_is_lat=%5BIS_LAT%5D&ads._fw_us_privacy=%5BCCPA_Value%5D&ads._fw_coppa=0&ads._fw_did=%5BIFA%5D&ads._fw_vcid2=512116:%5BIFA%5D&ads._fw_app_bundle=%5Bapp_bundle%5D&ads._fw_app_store_url=%5Bapp_store_url%5D&ads._fw_content_category=%5BIAB_content_category%5D&ads._fw_content_genre=%5Bcontent_genre%5D&ads._fw_content_language=es&ads._fw_content_rating=%5Bcontent_rating%5D&ads._fw_deviceMake=%5Bdevice_make%5D&ads._fw_device_model=%5Bdevice_model%5D&ads._fw_deviceType=3-Connected_TV&ads.appVersion=%5BAPP_VERSION%5D&ads.appName=XumoPlay&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.channelId=99951459&ads._fw_ifa_type=%5BIFA_TYPE%5D
-#EXTINF:-1 tvg-id="Cartoonito.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Niños",Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.us" tvg-logo="https://i.imgur.com/zFQWJRG.png" group-title="Niños",Cartoonito
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
-#EXTINF:-1 tvg-id="PlutoTvSeriesLatinas.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Series",Pluto Tv Series Latinas
+#EXTINF:-1 tvg-id="PlutoTvSeriesLatinas.us" tvg-logo="https://i.imgur.com/X8I9aPe.jpeg" group-title="Series",Pluto Tv Series Latinas
 https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
-#EXTINF:-1 tvg-id="Amc.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Peliculas",Amc
+#EXTINF:-1 tvg-id="Amc.us" tvg-logo="https://i.imgur.com/OIE2GLv.jpeg" group-title="Peliculas",Amc
 https://cdnbarinas.tvzamora.com/amc/index.m3u8
-#EXTINF:-1 tvg-id="Axn.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Peliculas",Axn
+#EXTINF:-1 tvg-id="Axn.us" tvg-logo="https://i.imgur.com/76OOA2W.png" group-title="Peliculas",Axn
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Bitme.mx" tvg-logo="https://i.ibb.co/nmp23M7/Logo-Bitme.png" group-title="Niños",Bitme
 https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
@@ -23,21 +23,21 @@ https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
 https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 tvg-id="Fx.us" tvg-logo="https://i.imgur.com/kR67fOY.png" group-title="Peliculas",Fx
 https://cdnbarinas.tvzamora.com/fx/index.m3u8
-#EXTINF:-1 tvg-id="Hbo.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Peliculas",Hbo
+#EXTINF:-1 tvg-id="Hbo.us" tvg-logo="https://i.imgur.com/UICpUPp.png" group-title="Peliculas",Hbo
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
-#EXTINF:-1 tvg-id="Hbo2.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Peliculas",HBO 2
+#EXTINF:-1 tvg-id="Hbo2.us" tvg-logo="https://i.imgur.com/yZVyAkz.png" group-title="Peliculas",HBO 2
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
-#EXTINF:-1 tvg-id="HboPlus.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Peliculas" ,Hbo+
+#EXTINF:-1 tvg-id="HboPlus.us" tvg-logo="https://i.imgur.com/fPBNZPw.png" group-title="Peliculas" ,Hbo+
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
-#EXTINF:-1 tvg-id="HboFamily us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Peliculas",HBO Family
+#EXTINF:-1 tvg-id="HboFamily us" tvg-logo="https://i.imgur.com/qqt3RgY.png" group-title="Peliculas",HBO Family
 https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
-#EXTINF:-1 tvg-id="HBOMundi.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" group-title="Peliculas",Hbo Mundi
+#EXTINF:-1 tvg-id="HBOMundi.us" tvg-logo="https://i.imgur.com/iS0aJLj.png" group-title="Peliculas",Hbo Mundi
 https://cdnbarinas.tvzamora.com/hbomundi/index.m3u8
-#EXTINF:-1 tvg-id="HboPop.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" group-title="Peliculas" ,Hbo Pop
+#EXTINF:-1 tvg-id="HboPop.us" tvg-logo="https://i.imgur.com/UHjRxxk.png" group-title="Peliculas" ,Hbo Pop
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-id="HboSignature.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" group-title="Peliculas" ,Hbo Signature
+#EXTINF:-1 tvg-id="HboSignature.us" tvg-logo="https://i.imgur.com/2MPe09h.png" group-title="Peliculas" ,Hbo Signature
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
-#EXTINF:-1 tvg-id="HboXtreme.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Peliculas",Hbo Xtreme
+#EXTINF:-1 tvg-id="HboXtreme.us" tvg-logo="https://i.imgur.com/fzzFsGs.png" group-title="Peliculas",Hbo Xtreme
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-id="Golden.mx" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Peliculas",Golden
 https://cdnbarinas.tvzamora.com/golden/index.m3u8
