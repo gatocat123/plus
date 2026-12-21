@@ -25,7 +25,7 @@ https://video2.getstreamhosting.com:19360/8092/8092.m3u8
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="Mexico",Canal 5 TV Cozumel
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
-#EXTINF:-1 tvg-id="ConectaTv.mx" tvg-name="Conecta Tv" tvg-logo="https://cdn.m3u.cl/logo/16_Conecta_TV.png" group-title="Musica", Conecta Tv
+#EXTINF:-1 tvg-id="ConectaTv.mx" tvg-logo="https://i.imgur.com/qaIyv0N.png" group-title="Musica", Conecta Tv
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 #EXTINF:-1 tvg-id="CrealaTv.mx" tvg-logo="https://i.imgur.com/dknGPgi.jpeg" group-title="Mexico",CreaIa Tv
 https://stream.crealatv.com/live.m3u8
@@ -183,7 +183,7 @@ http://168.196.127.137:6001/play/a08o/index.m3u8
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 #EXTINF:-1 tvg-id="VisionTv.gua" group-title="Peliculas" tvg-logo="https://i.imgur.com/VQsXrBU.jpeg", Vision Tv
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
-#EXTINF:-1 tvg-id="CosmosTv.ar" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="Peliculas",Cosmos Tv
+#EXTINF:-1 tvg-id="CosmosTv.ar" tvg-logo="https://i.imgur.com/fBVmLEr.jpeg" group-title="Peliculas",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="NeoTv.ar" group-title="Peliculas" tvg-logo="https://i.imgur.com/mZgThkD.png", Neo Tv
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
@@ -225,7 +225,7 @@ https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
 https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Niños",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Niños",Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://i.imgur.com/fgriz4D.png" group-title="Niños",Cartoon Network
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.ar" tvg-logo="https://i.imgur.com/VkqdqkC.png" group-title="Niños",Disney Channel
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
@@ -245,7 +245,7 @@ https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/in
 https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKids.us" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" group-title="Niños",Pluto TV Kids
 https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
-#EXTINF:-1 tvg-id="CanalClasicos.us" group-title="Niños" tvg-logo="https://i.imgur.com/4dn3eiW.jpeg", Canal Clasicos Animados
+#EXTINF:-1 tvg-id="CanalClasicos.us" tvg-logo="https://i.imgur.com/4dn3eiW.jpeg" group-title="Niños" , Canal Clasicos Animados
 https://183.giatvcdn.com/giatvplayout7/giatv-209599/index.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/zMvVomH.png", Cartoon Tv Classic
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?hdnts=st=1795744291~exp=1795765891~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/*!/payload/yupptvott_61_-1_1ab99093-9246-93dc-6166-aaf0f6a2b1e5_MX_131.196.246.186_yupptv_1_channel_6591_-1/*~data=yupptvott_61_-1_1ab99093-9246-93dc-6166-aaf0f6a2b1e5_MX_131.196.246.186_yupptv_1_channel_6591_-1~hmac=94d018856daea37479f5f1538e7f0282dda70a310add0540af62d0d76bc4f997&ads.content_custom_3_param=yuppfastint&ads.ip=131.196.246.186&did=1ab99093-9246-93dc-6166-aaf0f6a2b1e5&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.content_custom_1_param=&ads.channel=6591&ads.channel_name=CARTOONTVCLASSICS&ads.language=ENG&content_custom_2_param=fusion-mobilebrowser&ads.user=0&ads.ua=Mozilla/5.0(Linux;Android16;2409FPCC4GBuild/BP2A.250605.031.A3;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/157.0.8103.50MobileSafari/537.36
@@ -289,7 +289,7 @@ https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
 #EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar" tvg-logo="https://i.imgur.com/Vo6prbh.png" group-title="General",El Trece Internacional
 https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Entretenimiento",Comedy Central
+#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-logo="https://i.imgur.com/akriL2A.png" group-title="Entretenimiento",Comedy Central
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="VevoLatino.us" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Musica",Vevo Latino
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
@@ -357,7 +357,7 @@ https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8
 https://g4.vxral-slo.transport.edge-access.net/a01/ngrp:musictop-100188_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="IqChannel.cl" group-title="Musica" tvg-logo="https://i.imgur.com/g8qnZkl.png", Iq Channel
 https://rtmp.info/iqtv/envivo/playlist.m3u8
-#EXTINF:-1 tvg-id="SoyPlancha.cl" group-title="Musica" tvg-logo="https://imgur.com/jYaVSEh",Soy Plancha Tv
+#EXTINF:-1 tvg-id="SoyPlancha.cl" tvg-logo="https://i.imgur.com/QYT80E9.jpeg" group-title="Musica" ,Soy Plancha Tv
 https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioZona.cl" group-title="Musica" tvg-logo="https://i.imgur.com/mxZdh1e.jpeg" , Radio Zona 90.3
 https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
@@ -399,19 +399,19 @@ https://jmp2.uk/plu-68a3a97fd8f7693ae3f8575f.m3u8
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 #EXTINF:-1 tvg-id="TomYJerry.us" group-title="Niños;24/7" tvg-logo="https://i.imgur.com/RYXdzzR.jpeg", Tom Y Jerry
 https://hls.chiletvapp.com/tomyjerry/stream.m3u8
-#EXTINF:-1 tvg-id="TomYJerry.mx" group-title="Niños;24/7",Tom y Jerry
+#EXTINF:-1 tvg-id="TomYJerry.mx" tvg-logo="https://i.imgur.com/M44FdfP.jpeg" group-title="Niños;24/7",Tom y Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-212536/playlist.m3u8
-#EXTINF:-1 tvg-id="Cazafantasmas.mx" group-title="Niños;24/7",Cazafantasmas
+#EXTINF:-1 tvg-id="Cazafantasmas.mx" tvg-logo="https://i.imgur.com/Z2Zumh8.jpeg" group-title="Niños;24/7",Cazafantasmas
 https://183.giatvcdn.com/giatvplayout7/giatv-212574/playlist.m3u8
 #EXTINF:-1 tvg-id="ElChavoAnimado.cl" group-title="Niños;24/7" tvg-logo="https://i.imgur.com/iUznm4Z.jpeg", El Chavo Animado
 https://hls.chiletvapp.com/elchavo/stream.m3u8
-#EXTINF:-1 tvg-id="Chespirito.mx" group-title="24/7",Chespirito HD
+#EXTINF:-1 tvg-id="Chespirito.mx" tvg-logo="https://i.imgur.com/mbYmKth.jpeg" group-title="24/7",Chespirito
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
-#EXTINF:-1 tvg-id="ElChavoDelOcho.mx" tvg-name="El Chavo del Ocho" group-title="24/7",El Chavo del Ocho HD
+#EXTINF:-1 tvg-id="ElChavoDelOcho.mx" tvg-logo="https://i.imgur.com/qr7SEbb.jpeg" group-title="24/7",El Chavo del Ocho
 https://183.giatvcdn.com/giatvplayout7/giatv-208870/playlist.m3u8
-#EXTINF:-1 tvg-id="ElChavoDelOcho2.mx" tvg-name="El Chavo del Ocho 2" group-title="24/7",El Chavo del Ocho 2
+#EXTINF:-1 tvg-id="ElChavoDelOcho2.mx" tvg-logo="https://i.imgur.com/D0upWtt.jpeg" group-title="24/7",El Chavo del Ocho 2
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="El Chavo del Ocho 2" group-title="24/7",El Chavo del Ocho 2
+#EXTINF:-1 tvg-id="ElChavoDelOcho.mx" tvg-logo="https://i.imgur.com/0DraxwJ.jpeg" group-title="24/7",El Chavo del Ocho 2
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="LosSimpsons.mx" group-title="Niños;24/7" tvg-logo="https://i.imgur.com/tk9X8Xu.jpeg",Los Simpsons
 http://200.80.230.125:5056/Live/ec4de54cae5ae5c47a9f0359c5754e69/online-24-7_404.m3u8
@@ -425,8 +425,9 @@ https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-logo="https://i.imgur.com/DVC5w6H.png" group-title="Peliculas",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
-#EXTINF:-1 tvg-id="AneflixLive.us" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" group-title="Peliculas" ,Aneflix Live
-https://vaughn.live/
+#EXTINF:-1 tvg-id="AneflixLive.us" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" group-title="Peliculas;Premium" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" referrer="https://vaughn.live/",Aneflix Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 #EXTINF:-1 tvg-id="AVIRewind.us" tvg-logo="https://zplay.cl/LogosV2/AVIREWINDS_NEW.png" group-title="Peliculas",Avi Rewind
 http://45.70.201.81:8000/play/a010/index.m3u8
@@ -460,8 +461,9 @@ https://v1.tustreaming.cl/emociontv/index.m3u8
 http://23.237.104.106:8080/USA_IFC/index.m3u8
 #EXTINF:-1 tvg-id="Medium.de" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" group-title="Peliculas;Series",Medium
 https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
-#EXTINF:-1 tvg-id="MegaExtreno.us" tvg-logo="https://cdn.vaughnsoft.net/profile/1792355588/mega_extremo.jpg" group-title="Peliculas" ,Mega Extremo
-https://vaughn.live/
+#EXTINF:-1 tvg-id="MegaExtremo.us" tvg-logo="https://cdn.vaughnsoft.net/profile/1792355588/mega_extremo.jpg" group-title="Peliculas" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" referrer="https://vaughn.live/",Mega Extremo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv
 #EXTINF:-1 tvg-id="PersianaLatino.fr" tvg-logo="https://i.imgur.com/45lg6rl.png" group-title="Peliculas",Persiana Latino
 https://latinohls.persiana.live/hls/stream.m3u8
@@ -531,7 +533,7 @@ http://200.59.191.177:8000/play/a00j/index.m3u8
 https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
 #EXTINF:-1 tvg-id="TlPlus.sv" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="Animacion;Entretenimiento;Series",Tl+
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="Canal21.cl group-title="Peliculas;General" tvg-logo="https://i.imgur.com/IdbFu5l.jpeg", Canal 21 Chile
+#EXTINF:-1 tvg-id="Canal21.cl" group-title="Peliculas;General" tvg-logo="https://i.imgur.com/IdbFu5l.jpeg", Canal 21 Chile
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="GenTv.ar" group-title="Peliculas" tvg-logo="https://i.imgur.com/3FZFKh4.png",Gen Tv
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
@@ -671,7 +673,7 @@ http://200.115.120.1:8000/play/ca020/index.m3u8
 https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 #EXTINF:-1 tvg-id="ClaroMusicaTv.co" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Musica",Claro Musica Tv
 http://45.171.64.30:6060/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes" referrer="https://www.clarosports.com/",Claro Sports
+#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes" ,Claro Sports
 https://www.clarosports.com/
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes",Claro Sports
