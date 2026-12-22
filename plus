@@ -754,7 +754,8 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 http://go.iptvhn.net:25461/192/1922021/3424
 
 
-
+#EXTINF:-1 tvg-id="Tudn.us" tvg-name="USA: TUDN" tvg-logo="" group-title="Deportes",TUDN
+http://31.43.191.125:8080/vip7091778956577/3e62bec7d03c/156728
 #EXTINF:-1 tvg-id="" tvg-name="TNT HD" tvg-logo="https://e7.pngegg.com/pngimages/743/619/png-clipart-tnt-roku-television-channel-screen-actors-guild-award-tbs-tnt-film-television-trademark-thumbnail.png" group-title="PELICULAS",TNT HD
 http://go.iptvhn.net:25461/192/1922021/834
 #EXTINF:-1 tvg-id="" tvg-name="TNT SERIES  HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="PELICULAS",TNT SERIES  HD
