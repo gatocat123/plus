@@ -71,7 +71,7 @@ http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTvSeriesLatinas.us" tvg-logo="https://i.imgur.com/X8I9aPe.jpeg" group-title="Series",Pluto Tv Series Latinas
 https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
-#EXTINF:-1 tvg-id="AmcHd.us group-title="Peliculas;Premium",AMC HD
+#EXTINF:-1 tvg-id="AmcHd.us group-title="Peliculas",AMC HD
 http://181.225.96.99:8000/play/a06b/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="Amc.us" tvg-logo="https://i.imgur.com/QvMSLFs.jpeg" group-title="Series",Amc
 https://streaming.onnethn.com/AMC/playlist.m3u8
@@ -100,11 +100,11 @@ https://cdnbarinas.tvzamora.com/hbomundi/index.m3u8
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-id="HboSignature.us" tvg-logo="https://i.imgur.com/2MPe09h.png" group-title="Peliculas" ,Hbo Signature
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtreme.us" tvg-logo="https://i.imgur.com/Dn1PNUz.png" group-title="Peliculas;Premium",HBO Xtreme
+#EXTINF:-1 tvg-id="HBOXtreme.us" tvg-logo="https://i.imgur.com/Dn1PNUz.png" group-title="Peliculas",HBO Xtreme
 http://181.78.61.202:8000/play/a02a
-#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Peliculas;Premium",Golden Edge (1080p)
+#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Peliculas",Golden Edge (1080p)
 http://181.224.200.5:2277/play/a0bd/index.m3u8
-#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Peliculas;Premium",Golden Plus
+#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Peliculas",Golden Plus
 http://45.5.118.152:8000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="EntChannel.mx" group-title="Peliculas" tvg-logo="https://i.imgur.com/jtx96a5.jpeg", Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
@@ -132,29 +132,29 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.us" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="Peliculas",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
-#EXTINF:-1 tvg-id="AE.us" tvg-logo="https://i.imgur.com/7ACrlKW.png" group-title="General;Premium",A&E
+#EXTINF:-1 tvg-id="AE.us" tvg-logo="https://i.imgur.com/7ACrlKW.png" group-title="Peliculas",A&E
 http://190.93.224.42/AYE/index.m3u8
-#EXTINF:-1 group-title="Peliculas;Premium" tvg-logo="https://i.imgur.com/hz8sB3g.png", Studio Universal
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/hz8sB3g.png", Studio Universal
 https://stream.adysweb.com/stream_hls.php?v=YQEC-gxxW1YN
-#EXTINF:0 group-title="Peliculas;Premium",UNIVERSAL CHANNEL HD
+#EXTINF:0 group-title="Peliculas",UNIVERSAL CHANNEL HD
 #EXTGRP:Peliculas
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0mw
 #EXTINF:-1 tvg-id="UniversalCinema.us" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Peliculas",Universal Cinema
 http://45.167.1.138:8000/play/a06m
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-logo="https://i.imgur.com/PsbyFDj.png" group-title="Peliculas;Premium",TNT
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-logo="https://i.imgur.com/PsbyFDj.png" group-title="Peliculas",TNT
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="TNT.us" tvg-logo="https://i.imgur.com/ZOiQ7G4.png" group-title="Peliculas;Premium",TNT Colombia
+#EXTINF:-1 tvg-id="TNT.us" tvg-logo="https://i.imgur.com/ZOiQ7G4.png" group-title="Peliculas",TNT Colombia
 http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannel.us" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="Peliculas",DreamWorks Channel
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
-#EXTINF:-1 group-title="Peliculas;Premium" tvg-logo="https://i.imgur.com/USLy4bl.png", Star Channel
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/USLy4bl.png", Star Channel
 https://stream.adysweb.com/stream_hls.php?v=rVP_z00cbxqq
-#EXTINF:-1 tvg-id="StarChannel.us" tvg-logo="https://i.imgur.com/UCWmi8G.png" group-title="Peliculas;Premium",Star Channel South
+#EXTINF:-1 tvg-id="StarChannel.us" tvg-logo="https://i.imgur.com/UCWmi8G.png" group-title="Peliculas",Star Channel South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-id="CineSony.us" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Peliculas",Cine Sony 
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/YOGEJWN.jpeg" group-title="Peliculas;Premium",Sony Movies 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YOGEJWN.jpeg" group-title="Peliculas",Sony Movies 
 http://181.225.96.99:8000/play/a060/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="SonyChannel.us" tvg-logo="https://i.imgur.com/oZ42g9u.jpeg" group-title="Peliculas",Sony Channel
 https://streaming.onnethn.com/SONY_HD/index.m3u8
@@ -196,7 +196,7 @@ https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="NeoTv.ar" group-title="Peliculas" tvg-logo="https://i.imgur.com/mZgThkD.png", Neo Tv
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1 group-title="Mexico Premium" tvg-logo="https://i.imgur.com/4719DEh.png", Tnt Series
+#EXTINF:-1 group-title="Series" tvg-logo="https://i.imgur.com/4719DEh.png", Tnt Series
 https://stream.adysweb.com/stream_hls.php?v=DYVY1FcYysUZ
 #EXTINF:-1 tvg-id="AMCSeries.us" tvg-logo="https://i.imgur.com/9AUsa8r.png" group-title="Series",AMC Series
 http://45.171.64.30:6060/play/a005/index.m3u8
@@ -210,11 +210,11 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-logo="https://i.imgur.com/CL4kJuv.jpeg" group-title="Peliculas",Warner Channel
 http://45.70.168.162:12339/play/a00c/index.m3u8?fbclid=IwdGRzaAVRsvBjbGNrBVGy7GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVv6ZmbqQ7UG-eqKtW7k-hZhHy3MnjQkk1Njw0M2ZAeMRuMv7eIkv4e1utMs_aem_9tLKjZC0JrdtlE7A6KYSQQ
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://i.imgur.com/jseEpG2.png" group-title="Peliculas;Premium;Series",USA Network
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://i.imgur.com/jseEpG2.png" group-title="Peliculas",USA Network
 http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-id="Film&Arts.us" tvg-logo="https://i.imgur.com/Nog80oD.png" group-title="Peliculas",Film & Arts 
 https://cdnsbarinas.tvzamora.com/filmyarts/index.m3u8
-#EXTINF:-1 tvg-id="DePelicula.mx" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Peliculas;Premium",De Pelicula
+#EXTINF:-1 tvg-id="DePelicula.mx" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Peliculas",De Pelicula
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx" tvg-logo="https://i.imgur.com/YXrCGCS.png" group-title="Peliculas",De pelicula Plus
 https://telecine-pelimex-1-eu.xiaomi.wurl.tv/playlist.m3u8
@@ -224,7 +224,7 @@ https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClasico.us" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png" group-title="Niños",Nickelodeon Clásico
 https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Niños;Premium",Nickelodeon
+#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Niños",Nickelodeon
 http://181.224.255.210:8001/play/a0fm
 #EXTINF:-1 tvg-id="NickelodeonTeen.us" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" group-title="Niños",Nickelodeon Teen
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
@@ -236,9 +236,9 @@ https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://i.imgur.com/fgriz4D.png" group-title="Niños",Cartoon Network
 http://158.172.217.18:8000/play/a03a/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.ar" tvg-logo="https://i.imgur.com/VkqdqkC.png" group-title="Niños;Premium",Disney Channel
+#EXTINF:-1 tvg-id="DisneyChannel.ar" tvg-logo="https://i.imgur.com/VkqdqkC.png" group-title="Niños",Disney Channel
 http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJr.ar" tvg-logo="https://i.imgur.com/Y9q6vmF.png" group-title="Niños;Premium",Disney Jr.
+#EXTINF:-1 tvg-id="DisneyJr.ar" tvg-logo="https://i.imgur.com/Y9q6vmF.png" group-title="Niños",Disney Jr.
 http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.ar" tvg-logo="https://i.imgur.com/qEhWmB9.jpeg" group-title="Niños",Disney Jr. Latin
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
@@ -312,15 +312,15 @@ https://stream.adysweb.com/stream_hls.php?v=3myNXJkfO1wV
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 group-title="Documentales" tvg-logo="https://i.imgur.com/vvpuBG6.png", Discovery Home & Health
 https://stream.adysweb.com/stream_hls.php?v=q2UujySNgnoy
-#EXTINF:-1 group-title="-",Discovery Science
+#EXTINF:-1 group-title="Documental",Discovery Science
 http://181.225.96.99:8000/play/a05s/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="DiscoveryTheater.us" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="Documentales",Discovery Theater
 http://181.224.200.5:2277/play/a0bj/index.m3u8
-#EXTINF:-1 group-title="-",Discovery Turbo
+#EXTINF:-1 group-title="Documental",Discovery Turbo
 http://45.70.168.162:12339/play/a016/index.m3u8?fbclid=IwdGRzaAVRsvBjbGNrBVGy7GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVv6ZmbqQ7UG-eqKtW7k-hZhHy3MnjQkk1Njw0M2ZAeMRuMv7eIkv4e1utMs_aem_9tLKjZC0JrdtlE7A6KYSQQ
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Documentales",Discovery World
 http://168.196.127.137:6001/play/a097/index.m3u8
-#EXTINF:-1 tvg-id="History.us" tvg-logo="https://i.imgur.com/J9m8nVD.png" group-title="Documentary",History
+#EXTINF:-1 tvg-id="History.us" tvg-logo="https://i.imgur.com/J9m8nVD.png" group-title="Documental",History
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1 tvg-id="History2.us" tvg-logo="https://i.imgur.com/gjcnXMd.png" group-title="Documentales",History 2
 https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
@@ -392,7 +392,7 @@ http://190.124.20.69/TeleNostalgia/index.m3u8
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MundoDeLaMusica.cl" tvg-name="Mundo de la Musica TV" tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png" group-title="Musica", Mundo de la Musica TV
 https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="Goku Tv" tvg-id="GokuTv.mx" tvg-logo="https://i.imgur.com/YQFO2Kw.png" group-title="Animacion;24/7",Goku Tv Hd
+#EXTINF:-1 tvg-name="Goku Tv" tvg-id="GokuTv.mx" tvg-logo="https://i.imgur.com/YQFO2Kw.png" group-title="Anime;24/7",Goku Tv Hd
 https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 #EXTINF:-1 tvg-id="DragonBall.mx" tvg-id="685a996c7c4f2ad40cb4f276" tvg-chno="301" tvg-name="Dragon Ball" tvg-logo="https://images.pluto.tv/channels/685a996c7c4f2ad40cb4f276/colorLogoPNG_1756876796024.png" group-title="Anime;24/7",Dragon Ball
 https://jmp2.uk/plu-685a996c7c4f2ad40cb4f276.m3u8
@@ -434,7 +434,7 @@ https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-logo="https://i.imgur.com/DVC5w6H.png" group-title="Peliculas",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
-#EXTINF:-1 tvg-id="AneflixLive.us" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" group-title="Peliculas;Premium" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" referrer="https://vaughn.live/",Aneflix Live
+#EXTINF:-1 tvg-id="AneflixLive.us" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" group-title="Peliculas" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" referrer="https://vaughn.live/",Aneflix Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
@@ -450,17 +450,17 @@ http://181.225.96.99:8000/play/a03d/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4
 http://181.225.96.99:8000/play/a01u/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="FmhFamily.us" tvg-logo="https://i.imgur.com/mubzMuF.png" group-title="Peliculas",Fmh Family
 http://181.225.96.99:8000/play/a01v/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
-#EXTINF:-1 tvg-id="FmhKids.us" tvg-logo="https://i.imgur.com/0avifJb.png" group-title="-",Fmh Kids
+#EXTINF:-1 tvg-id="FmhKids.us" tvg-logo="https://i.imgur.com/0avifJb.png" group-title="Niños",Fmh Kids
 http://181.225.96.99:8000/play/a01w/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
-#EXTINF:-1 tvg-id="FmhKizzt.us" tvg-logo="https://i.imgur.com/H0D6QoZ.png" group-title="-",Fmh Kizzt
+#EXTINF:-1 tvg-id="FmhKizzt.us" tvg-logo="https://i.imgur.com/H0D6QoZ.png" group-title="Musica",Fmh Kizzt
 http://181.225.96.99:8000/play/a01x/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
-#EXTINF:-1 tvg-id="FmhMovies.us" tvg-logo="https://i.imgur.com/w9SNmd7.png" group-title="-",Fmh Movies
+#EXTINF:-1 tvg-id="FmhMovies.us" tvg-logo="https://i.imgur.com/w9SNmd7.png" group-title="Peliculas",Fmh Movies
 http://181.225.96.99:8000/play/a01y/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="FmhRewind.us" tvg-logo="https://i.imgur.com/iZ8I01t.png" group-title="Peliculas",Fmh Rewind
 http://181.225.96.99:8000/play/a01z/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
-#EXTINF:-1 tvg-id="MovieSphere.us" tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="Peliculas;Premium",Moviesphere 
+#EXTINF:-1 tvg-id="MovieSphere.us" tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="Peliculas",Moviesphere 
 https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="MovieSphereGold.us" tvg-logo="https://i.imgur.com/fxMd7jo.png" group-title="Peliculas;Premium",Moviesphere Gold
+#EXTINF:-1 tvg-id="MovieSphereGold.us" tvg-logo="https://i.imgur.com/fxMd7jo.png" group-title="Peliculas",Moviesphere Gold
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaCineTv.do" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="Peliculas",Mega Cine Tv
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
@@ -492,19 +492,19 @@ https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-logo="https://i.imgur.com/2UROzSc.png" group-title="Peliculas",Zylo Cine Western
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
-#EXTINF:-1 tvg-id="eSportsMaxTv.ve" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Animacion;Niños",eSports Max Tv
+#EXTINF:-1 tvg-id="eSportsMaxTv.ve" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Anime",eSports Max Tv
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="GikTvmx.mx" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Animacion;Entretenimiento",GikTtvmx
+#EXTINF:-1 tvg-id="GikTvmx.mx" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Anime",GikTtvmx
 https://pistream.ddns.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MAXAnime.ve" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Animacion",MAX Anime
+#EXTINF:-1 tvg-id="MAXAnime.ve" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Anime",MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
-#EXTINF:-1 tvg-id="TigueritoTv.do" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="Animacion;Niños",Tiguerito Tv
+#EXTINF:-1 tvg-id="TigueritoTv.do" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="Anime;Niños",Tiguerito Tv
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-logo="https://i.imgur.com/NRTXmgM.png" group-title="Niños",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe" tvg-logo="https://i.imgur.com/ZDI4e7r.jpeg" group-title="Niños",Chikitoonz
 http://45.70.201.81:8000/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="DiosTeVe.hn" tvg-logo="https://i.imgur.com/7hNwUV2.png" group-title="Religioso",Dios Te Ve
+#EXTINF:-1 tvg-id="DiosTeVe.hn" tvg-logo="https://i.imgur.com/7hNwUV2.png" group-title="Religioso;Peliculas",Dios Te Ve
 https://s.emisoras.tv:8081/diostevetv/index.m3u8
 #EXTINF:-1 tvg-id="ElChavoTv.mx" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="Niños",El Chavo Tv
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
@@ -540,13 +540,13 @@ http://181.78.12.119:16123/play/ch19/index.m3u8
 https://stream.adysweb.com/stream_hls.php?v=M5PEdbasdnXl
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/DMzDomH.png", Espn 7
 https://stream.adysweb.com/stream_hls.php?v=j0VqZE7Dl-rL
-#EXTINF:-1 tvg-id="Ewtn.us" tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw" group-title="Religioso",Ewtn
+#EXTINF:-1 tvg-id="Ewtn.us" tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw" group-title="Religioso;General",Ewtn
 http://45.167.1.138:8000/play/a01m
 #EXTINF:-1 tvg-id="Ivc.ve" tvg-logo="https://i.imgur.com/HyXYR2o.png" group-title="General",Ivc
 http://200.59.191.177:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="Numeros.us" tvg-logo="https://images.pluto.tv/channels/67f960680072d6b187a0682e/colorLogoPNG_1747415112008.png" group-title="Series",Números
 https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
-#EXTINF:-1 tvg-id="TlPlus.sv" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="Animacion;Entretenimiento;Series",Tl+
+#EXTINF:-1 tvg-id="TlPlus.sv" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="Entretenimiento",Tl+
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Canal21.cl" group-title="Peliculas;General" tvg-logo="https://i.imgur.com/IdbFu5l.jpeg", Canal 21 Chile
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8?PlaylistM3UCL
@@ -568,7 +568,7 @@ https://live.obslivestream.com/viaaltomayomux/index.m3u8
 https://movil.ejeserver.com/live/visiondorada.m3u8
 #EXTINF:-1 tvg-id="Nstv.pe" group-title="General;Peliculas" tvg-logo="https://i.imgur.com/hHgkdAf.jpeg", Nstv
 https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
-#EXTINF:-1 tvg-id="CanatñTv.do" group-title="Peliculas " tvg-logo="https://i.imgur.com/oWDyujZ.jpeg", Cana Tv
+#EXTINF:-1 tvg-id="CanatñTv.do" group-title="Peliculas" tvg-logo="https://i.imgur.com/oWDyujZ.jpeg", Cana Tv
 https://cdnfox.hostlagarto.com/canatvdigital/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DeltaTv.pe" group-title="Peliculas" tvg-logo="https://i.imgur.com/wlxJHcG.png", Delta Tv
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
@@ -743,7 +743,7 @@ https://eu1.servers10.com:8081/8004/index.m3u8
 http://181.119.97.124:8080/play/a00t/index.m3u8
 #EXTINF:-1 tvg-id="SaborTV.cl" tvg-logo="https://cdn.m3u.cl/logo/416_Sabor_TV.png" group-title="Musica",Sabor TV
 https://v1.tustreaming.cl/sabortv/index.m3u8
-#EXTINF:-1 tvg-id="TarimaTV.do" tvg-logo="https://vercanalesdominicanos.com/wp-content/uploads/2026/03/tarima.png" group-title="Music",Tarima TV
+#EXTINF:-1 tvg-id="TarimaTV.do" tvg-logo="https://vercanalesdominicanos.com/wp-content/uploads/2026/03/tarima.png" group-title="Musica",Tarima TV
 http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs" tvg-logo="https://i.imgur.com/POdTmaD.png" group-title="Musica",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
@@ -812,3 +812,4 @@ http://go.iptvhn.net:25461/192/1922021/3424
 http://go.iptvhn.net:25461/192/1922021/3425
 #EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
 http://go.iptvhn.net:25461/192/1922021/3426
+
