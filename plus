@@ -312,15 +312,15 @@ https://stream.adysweb.com/stream_hls.php?v=3myNXJkfO1wV
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 group-title="Documentales" tvg-logo="https://i.imgur.com/vvpuBG6.png", Discovery Home & Health
 https://stream.adysweb.com/stream_hls.php?v=q2UujySNgnoy
-#EXTINF:-1 group-title="Documental",Discovery Science
+#EXTINF:-1 group-title="Documentales",Discovery Science
 http://181.225.96.99:8000/play/a05s/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="DiscoveryTheater.us" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="Documentales",Discovery Theater
 http://181.224.200.5:2277/play/a0bj/index.m3u8
-#EXTINF:-1 group-title="Documental",Discovery Turbo
+#EXTINF:-1 group-title="Documentales",Discovery Turbo
 http://45.70.168.162:12339/play/a016/index.m3u8?fbclid=IwdGRzaAVRsvBjbGNrBVGy7GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVv6ZmbqQ7UG-eqKtW7k-hZhHy3MnjQkk1Njw0M2ZAeMRuMv7eIkv4e1utMs_aem_9tLKjZC0JrdtlE7A6KYSQQ
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Documentales",Discovery World
 http://168.196.127.137:6001/play/a097/index.m3u8
-#EXTINF:-1 tvg-id="History.us" tvg-logo="https://i.imgur.com/J9m8nVD.png" group-title="Documental",History
+#EXTINF:-1 tvg-id="History.us" tvg-logo="https://i.imgur.com/J9m8nVD.png" group-title="Documentales",History
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1 tvg-id="History2.us" tvg-logo="https://i.imgur.com/gjcnXMd.png" group-title="Documentales",History 2
 https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
