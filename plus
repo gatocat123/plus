@@ -73,6 +73,8 @@ http://138.121.15.230:9002/UNIVISION/index.m3u8
 https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
 #EXTINF:-1 tvg-id="AmcHd.us group-title="Peliculas;Premium",AMC HD
 http://181.225.96.99:8000/play/a06b/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
+#EXTINF:-1 tvg-id="Amc.us" tvg-logo="https://i.imgur.com/QvMSLFs.jpeg" group-title="Series",Amc
+https://streaming.onnethn.com/AMC/playlist.m3u8
 #EXTINF:-1 tvg-id="Axn.us" tvg-logo="https://i.imgur.com/76OOA2W.png" group-title="Peliculas",Axn
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Bitme.mx" tvg-logo="https://i.ibb.co/nmp23M7/Logo-Bitme.png" group-title="Niños",Bitme
@@ -196,8 +198,6 @@ https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 group-title="Mexico Premium" tvg-logo="https://i.imgur.com/4719DEh.png", Tnt Series
 https://stream.adysweb.com/stream_hls.php?v=DYVY1FcYysUZ
-#EXTINF:-1 tvg-id="AmcSeries.us" tvg-logo="https://i.imgur.com/QvMSLFs.jpeg" group-title="Series",Amc Series
-https://streaming.onnethn.com/AMC/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCSeries.us" tvg-logo="https://i.imgur.com/9AUsa8r.png" group-title="Series",AMC Series
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDramasCoreanos.us" tvg-logo="https://images.pluto.tv/channels/6185a9a88b2ce30007de5128/colorLogoPNG_1765467371603.png" group-title="Series",Pluto TV Dramas Coreanos
@@ -210,12 +210,12 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-logo="https://i.imgur.com/CL4kJuv.jpeg" group-title="Peliculas",Warner Channel
 http://45.70.168.162:12339/play/a00c/index.m3u8?fbclid=IwdGRzaAVRsvBjbGNrBVGy7GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVv6ZmbqQ7UG-eqKtW7k-hZhHy3MnjQkk1Njw0M2ZAeMRuMv7eIkv4e1utMs_aem_9tLKjZC0JrdtlE7A6KYSQQ
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://i.imgur.com/LbGvnjC.png" group-title="Peliculas",USA Network
-https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://i.imgur.com/jseEpG2.png" group-title="Peliculas;Premium;Series",USA Network
+http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-id="Film&Arts.us" tvg-logo="https://i.imgur.com/Nog80oD.png" group-title="Peliculas",Film & Arts 
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
-#EXTINF:-1 tvg-id="DePelicula.mx" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Peliculas",De Pelicula
-https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
+#EXTINF:-1 tvg-id="DePelicula.mx" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Peliculas;Premium",De Pelicula
+http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx" tvg-logo="https://i.imgur.com/YXrCGCS.png" group-title="Peliculas",De pelicula Plus
 https://telecine-pelimex-1-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.us" tvg-logo="https://i.imgur.com/zFQWJRG.png" group-title="Niños",Cartoonito
