@@ -94,12 +94,12 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 http://go.iptvhn.net:25461/192/1922021/1289
 #EXTINF:-1 tvg-id="HBOFamily.us" tvg-logo="https://i.imgur.com/RNPodYd.png" group-title="Peliculas",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="HBOMundi.us" tvg-logo="https://i.imgur.com/iS0aJLj.png" group-title="Peliculas",Hbo Mundi
-https://cdnbarinas.tvzamora.com/hbomundi/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HBO Mundi" tvg-logo="https://i.imgur.com/VjPXy3B.png" group-title="Peliculas",HBO Mundi
+http://31.43.191.125:8080/vip7091778956577/3e62bec7d03c/4783
 #EXTINF:-1 tvg-id="HboPop.us" tvg-logo="https://i.imgur.com/UHjRxxk.png" group-title="Peliculas" ,Hbo Pop
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-id="HboSignature.us" tvg-logo="https://i.imgur.com/2MPe09h.png" group-title="Peliculas" ,Hbo Signature
-https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HBO SIGNATURE" tvg-logo="https://docdog.top/logo/countries//argentina/hbo-signature-ar.png" group-title="Peliculas",HBO SIGNATURE
+http://31.43.191.125:8080/vip7091778956577/3e62bec7d03c/4777
 #EXTINF:-1 tvg-id="HBOXtreme.us" tvg-logo="https://i.imgur.com/Dn1PNUz.png" group-title="Peliculas",HBO Xtreme
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Peliculas",Golden Edge (1080p)
@@ -440,7 +440,7 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 #EXTINF:-1 tvg-id="AVIRewind.us" tvg-logo="https://zplay.cl/LogosV2/AVIREWINDS_NEW.png" group-title="Peliculas",Avi Rewind
 http://45.70.201.81:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="BomCine.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" group-title="Peliculas",Bom Cine
+#EXTINF:-1 tvg-id="BomCine.es" tvg-logo="https://i.imgur.com/4lLF1WM.png" group-title="Peliculas",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Peliculas",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
@@ -689,7 +689,6 @@ https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 #EXTINF:-1 tvg-id="ClaroMusicaTv.co" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Musica",Claro Musica Tv
 http://45.171.64.30:6060/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes" ,Claro Sports
-https://www.clarosports.com/
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
@@ -707,7 +706,7 @@ http://168.196.127.137:6001/play/a070/index.m3u8
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us" tvg-logo="https://i.imgur.com/JpKvjZe.png" group-title="Peliculas",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
-#EXTINF:-1 tvg-id="StarzEncoreSpanish.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png" group-title="Peliculas",Starz Encore Spanish
+#EXTINF:-1 tvg-id="StarzEncoreSpanish.us" tvg-logo="https://i.imgur.com/hzNqc7R.png" group-title="Peliculas",Starz Encore Español
 http://168.228.44.241:9998/play/a0e1/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us" tvg-logo="https://i.imgur.com/eE9FzEP.png" group-title="Niños;Peliculas",Starz Kids & Family
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
@@ -812,4 +811,3 @@ http://go.iptvhn.net:25461/192/1922021/3424
 http://go.iptvhn.net:25461/192/1922021/3425
 #EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
 http://go.iptvhn.net:25461/192/1922021/3426
-
