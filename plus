@@ -204,8 +204,6 @@ http://45.171.64.30:6060/play/a005/index.m3u8
 https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDramasCoreanosTeen.us" tvg-logo="https://images.pluto.tv/channels/6661d5424b10960008599fa3/colorLogoPNG_1765467438253.png" group-title="Series",Pluto TV Dramas Coreanos Teen
 https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8
-#EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="Peliculas",Popcorn Central
-https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.co" tvg-logo="https://i.imgur.com/AGuoYyT.png" group-title="Peliculas",Warner Channel Colombia
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-logo="https://i.imgur.com/CL4kJuv.jpeg" group-title="Peliculas",Warner Channel
